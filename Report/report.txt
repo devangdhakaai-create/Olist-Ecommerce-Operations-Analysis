@@ -1,0 +1,21 @@
+Business Context
+Understanding customer geographic concentration helps guide marketing, logistics planning, and expansion strategy.
+
+Dataset Overview
+Customer-level data with city, state, and ZIP code attributes.
+
+Cleaning & Preparation
+Removed duplicates, normalized columns, validated customer identifiers.
+
+Analysis
+State-wise concentration
+City-level dominance
+ZIP code clustering
+
+Insights
+São Paulo dominates customer base → market saturation risk
+Urban concentration suggests untapped rural markets
+ZIP clustering indicates potential micro-targeting zones
+
+Conclusion
+Customer distribution is highly skewed toward a few regions, indicating expansion opportunities outside major urban centers.
